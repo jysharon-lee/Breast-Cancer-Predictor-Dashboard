@@ -57,12 +57,12 @@ To provide the model with a stronger clinical signal than raw measurements alone
 
 ### 2. Clinical Threshold Tuning (Youden's J)
 In oncology prediction, standard model thresholds (0.50) are often unsafe because they treat False Positives (false alarms) and False Negatives (missed risks) equally.
-* We mapped out the **ROC Curve** and calculated **Youden's J statistic** (Sensitivity + Specificity - 1) across all possible thresholds.
+* I've mapped out the **ROC Curve** and calculated **Youden's J statistic** (Sensitivity + Specificity - 1) across all possible thresholds.
 * The optimal threshold was found to be **0.5411**.
 * Applying this threshold drastically improved the model's ability to catch true high-risk patients, reducing dangerous False Negatives down to just 16 cases out of the 384-patient test set.
 
 ### 3. Rigorous Validation (5-Fold Stratified CV)
-To prevent overfitting and ensure the model generalizes well to unseen patient profiles, we implemented **5-Fold Stratified Cross-Validation** alongside `RandomizedSearchCV` during the hyperparameter tuning phase. This guaranteed that the class imbalances (survival vs. mortality) were equally represented across every training fold.
+To prevent overfitting and ensure the model generalizes well to unseen patient profiles, I've implemented **5-Fold Stratified Cross-Validation** alongside `RandomizedSearchCV` during the hyperparameter tuning phase. This guaranteed that the class imbalances (survival vs. mortality) were equally represented across every training fold.
 
 ---
 
