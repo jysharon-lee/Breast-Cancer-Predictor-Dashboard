@@ -2,8 +2,7 @@
 
 An end-to-end Machine Learning pipeline and interactive clinical dashboard designed to predict 5-year survival rates for breast cancer patients. This project leverages the **METABRIC** dataset to build a highly interpretable XGBoost model, optimized specifically for clinical safety (maximizing recall for high-risk patients).
 
-![Clinical Profiler Dashboard](assets/dashboard_profiler.png)
-*(Note: Please add your screenshot of the Clinical Profiler here as `assets/dashboard_profiler.png`)*
+![Clinical Profiler Dashboard](dashboard/assets/dashboard_profiler.png)
 
 ## Project Overview
 
@@ -75,16 +74,14 @@ The tuned XGBoost model achieved robust predictive capabilities while maintainin
 * **High-Risk Recall:** `81%` (Successfully catching 8 out of 10 patients who will not survive past 5 years).
 * **Interpretability:** Integrated **SHAP (SHapley Additive exPlanations)** directly into the dashboard. Every single prediction generates a dynamic waterfall chart explaining exactly *why* the AI arrived at its conclusion, bridging the "black-box" trust gap for medical professionals.
 
-![SHAP Interpretability](assets/shap_waterfall.png)
-*(Note: Please add your screenshot of the SHAP waterfall chart here as `assets/shap_waterfall.png`)*
+![SHAP Interpretability](dashboard/assets/shap_waterfall.png)
 
 ---
 
 ## 🌍 Global Context (GLOBOCAN)
 The dashboard also includes an epidemiology exploration page, comparing the widespread incidence of Breast Cancer to highly clustered, region-specific cancers like Nasopharyngeal Carcinoma (NPC), highlighting the global need for tailored, AI-driven diagnostic tools.
 
-![Global Epidemiology](assets/dashboard_globocan.png)
-*(Note: Please add your screenshot of the Global Epidemiology page here as `assets/dashboard_globocan.png`)*
+![Global Epidemiology](dashboard/assets/dashboard_globocan.png)
 
 ---
 
